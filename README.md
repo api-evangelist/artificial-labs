@@ -108,7 +108,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Security](https://artificial.io/security/)
 - [Compliance](https://trust.artificial.io/)
 - [Terms of service](https://artificial.io/website-terms/)
-- [Privacy policy](https://artificial.io/privacy/)
+- [Privacy policy](https://artificial.io/privacy-policy)
 - [GitHub](https://github.com/artificial-labs)
 
 ## API Evangelist rating
