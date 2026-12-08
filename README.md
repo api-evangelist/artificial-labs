@@ -72,6 +72,10 @@ Artificial Labs is a London-based insurance technology company building algorith
 
 Everything profiled for Artificial Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/artificial-labs/](https://apis.io/providers/artificial-labs/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Artificial Labs API](https://apis.io/apis/artificial-labs/artificial-labs-api/) — Artificial Labs provides partner‑gated insurance underwriting and placement APIs, documented behind a login on docs.artificial.io. No public…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -113,18 +117,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 43.4 |
+| Access clarity | 53.2 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,6 +153,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 46.5** — Insurance
 
